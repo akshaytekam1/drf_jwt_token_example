@@ -173,3 +173,13 @@ urlpatterns = [
 ]
 
 ```
+
+### Refresh Token
+This is work if your access token expire, to update access Token you need to call this api "/api/token/refresh/" that defined default by jwt. That is Post method api with Body data carry refresh token like:
+```
+Post http://127.0.0.1:8000/api/token/refresh/
+Body: {
+  "refresh": "<refresh Token>"
+}
+```
+> Note: No authorization is required for this API.
